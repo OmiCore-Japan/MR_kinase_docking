@@ -76,7 +76,7 @@ SHARD=results/shards/part_$$.tsv
 if [ "$cls" = "compound" ]; then
     outf="results/poses/${tag}__${lig}.pdbqt"; modes=9
 else
-    outf=$(mktemp /tmp/claude-1000/s/354708295265/scratchpad/dk.XXXXXX.pdbqt); modes=3
+    outf=$(mktemp "${SCRATCH:-${TMPDIR:-/tmp}}/dk.XXXXXX.pdbqt"); modes=3
 fi
 
 t0=$(date +%s.%N)

@@ -12,13 +12,13 @@ Hydrophobic contacts are not drawn as lines - at 8-13 per complex they bury the
 picture - but the residues making them are shown as sticks and counted in the
 caption.
 """
-import json, os, subprocess, sys, shutil
+import json, os, subprocess, sys, shutil, tempfile
 
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + "/..")
 IN, IX = "structural/complexes_all", "structural/interactions"
 OUT = "structural/images_v2"
 os.makedirs(OUT, exist_ok=True)
-SCRATCH = "/tmp/claude-1000/s/560956293401/scratchpad"
+SCRATCH = os.environ.get("SCRATCH") or tempfile.mkdtemp(prefix="render_v2_")
 SHIM = f"{SCRATCH}/shim"
 
 PYMOL = shutil.which("pymol") or os.path.expanduser("~/miniconda3/envs/crc-viz/bin/pymol")

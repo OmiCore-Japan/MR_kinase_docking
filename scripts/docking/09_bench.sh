@@ -7,7 +7,7 @@ cd "$(dirname "$0")/.."
 source scripts/resources.sh
 VINA=~/miniconda3/envs/crc/bin/vina
 N=${1:-960}
-B=/tmp/claude-1000/s/354708295265/scratchpad/bench_tp
+B=${SCRATCH:-${TMPDIR:-/tmp}}/bench_tp
 rm -rf $B; mkdir -p $B
 
 # all receptor/ligand ids

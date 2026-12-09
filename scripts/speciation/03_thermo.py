@@ -13,7 +13,7 @@ isomerisation free energy by roughly RT ln(n_open/n_closed).
 
 Conformers with an imaginary frequency are dropped and counted, not silently kept.
 """
-import os, sys, subprocess, math, json, glob, shutil
+import os, sys, subprocess, math, json, glob, shutil, tempfile
 from concurrent.futures import ProcessPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -22,7 +22,7 @@ XTB = os.path.expanduser("~/miniconda3/envs/crc/bin/xtb")
 HARTREE = 627.5094740631  # kcal/mol
 RT = 0.0019872041 * 298.15  # kcal/mol
 EWIN = 6.0  # kcal/mol, conformers kept for thermochemistry
-SCRATCH = "/tmp/claude-1000/s/354708295265/scratchpad/thermo"
+SCRATCH = os.path.join(os.environ.get("SCRATCH") or tempfile.gettempdir(), "thermo")
 
 def read_ensemble(path):
     """CREST multi-xyz -> [(energy_Eh, [(elem,x,y,z), ...]), ...]"""

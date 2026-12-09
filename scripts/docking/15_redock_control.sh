@@ -32,11 +32,11 @@ sc=$($VINA --receptor "receptors/pdbqt/${tag}.pdbqt" --ligand "$lp" \
       | awk '$1=="1"{print $2;exit}')
 [ -s "$out" ] || { echo -e "$tag\tNA\tNA\tdock-fail" >> control/redock_rmsd.tsv; exit 0; }
 # best-pose RMSD and best-of-9 RMSD, symmetry corrected
-top=$($OB "$out" -O /tmp/claude-1000/s/354708295265/scratchpad/rd_$$.sdf -f 1 -l 1 >/dev/null 2>&1 && \
-      $OBRMS "$xtal" /tmp/claude-1000/s/354708295265/scratchpad/rd_$$.sdf 2>/dev/null | awk '{print $NF}')
-allr=$($OB "$out" -O /tmp/claude-1000/s/354708295265/scratchpad/rda_$$.sdf >/dev/null 2>&1 && \
-      $OBRMS "$xtal" /tmp/claude-1000/s/354708295265/scratchpad/rda_$$.sdf 2>/dev/null | awk '{print $NF}' | sort -n | head -1)
-rm -f /tmp/claude-1000/s/354708295265/scratchpad/rd_$$.sdf /tmp/claude-1000/s/354708295265/scratchpad/rda_$$.sdf
+top=$($OB "$out" -O "${SCRATCH:-${TMPDIR:-/tmp}}/rd_$$.sdf" -f 1 -l 1 >/dev/null 2>&1 && \
+      $OBRMS "$xtal" "${SCRATCH:-${TMPDIR:-/tmp}}/rd_$$.sdf" 2>/dev/null | awk '{print $NF}')
+allr=$($OB "$out" -O "${SCRATCH:-${TMPDIR:-/tmp}}/rda_$$.sdf" >/dev/null 2>&1 && \
+      $OBRMS "$xtal" "${SCRATCH:-${TMPDIR:-/tmp}}/rda_$$.sdf" 2>/dev/null | awk '{print $NF}' | sort -n | head -1)
+rm -f "${SCRATCH:-${TMPDIR:-/tmp}}/rd_$$.sdf" "${SCRATCH:-${TMPDIR:-/tmp}}/rda_$$.sdf"
 echo -e "$tag\t${top:-NA}\t${allr:-NA}\t${sc:-NA}" >> control/redock_rmsd.tsv
 INNER
 chmod +x control/one.sh

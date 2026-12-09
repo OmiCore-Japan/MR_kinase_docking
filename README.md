@@ -76,6 +76,17 @@ conda activate fluorescein-kinome
 # then, from the appropriate directory, run the scripts in numeric order
 ```
 
+Scripts that need scratch space honour a `SCRATCH` environment variable, and
+fall back to the system temporary directory when it is unset:
+
+```bash
+export SCRATCH=/path/with/room        # the docking screen writes heavily here
+```
+
+AutoDock Vina, xtb, CREST and PyMOL are invoked by path in a few scripts
+(`~/miniconda3/envs/...`), since they are installed outside the conda
+environment above; adjust those paths to your own installation.
+
 The stochastic steps of the docking workflow are seeded -- ETKDGv3 uses seed
 20261206, every Vina call passes `--seed 42`, and the bootstrap confidence
 intervals use a fixed seed -- so the docking results, the statistics and the
@@ -112,5 +123,9 @@ licence and citation; the manuscript cites them individually.
 
 ## Licence
 
-See `LICENSE-NOTE.md` -- a licence still needs to be chosen before the
-repository is made public.
+The code under `scripts/` is MIT licensed (see [`LICENSE`](LICENSE)); the
+derived tables in `data/` and the figures in `figures/` are released under
+[CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). See
+[`LICENSE-NOTE.md`](LICENSE-NOTE.md) for what this does and does not cover -- in
+particular the third-party tools and the upstream KLIFS and ChEMBL data, which
+carry their own terms.

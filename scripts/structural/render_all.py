@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Render every selected MR-kinase complex with the same scene recipe."""
-import json, os, subprocess, sys
+import json, os, subprocess, sys, tempfile
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + "/../..")
 PYMOL = os.path.expanduser("~/miniconda3/envs/crc-viz/bin/pymol")
 TPL = open("structural/scripts/render.pml.tpl").read()
 man = json.load(open("structural/complexes/manifest.json"))
 LIGCOL = {"MR1": "tv_orange", "MR2": "orange", "MR3": "sand", "MR4": "wheat"}
 VIEWS = {"": ("0", "0"), "_v2": ("-25", "35")}
+SCRATCH = os.environ.get("SCRATCH") or tempfile.mkdtemp(prefix="render_all_")
+os.makedirs(SCRATCH, exist_ok=True)
 
 for m in man:
     n = m["name"]
@@ -38,7 +40,7 @@ for m in man:
                 .replace("{LIGCOLOR}", LIGCOL.get(base, "orange"))
                 .replace("{ZOOM}", "9.0").replace("{TURNX}", tx).replace("{TURNY}", ty)
                 .replace("{W}", "2400").replace("{H}", "1920").replace("{PNG}", png))
-        tmp = f"/tmp/claude-1000/s/354708295265/scratchpad/r_{n}{suff}.pml"
+        tmp = os.path.join(SCRATCH, f"r_{n}{suff}.pml")
         open(tmp, "w").write(s)
         r = subprocess.run([PYMOL, "-cq", tmp], capture_output=True, text=True)
         err = [l for l in (r.stdout + r.stderr).splitlines()
