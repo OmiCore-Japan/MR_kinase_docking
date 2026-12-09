@@ -1,0 +1,252 @@
+kinase	pdb	ligand	tier	interaction	detail	residue	klifs_position	klifs_role	distance_A	H_dist_A	angle_deg	rotamer_relaxed
+ROS1	4uxl	MR2_open	canonical	hydrophobic		LEU1951	3	G-rich loop	3.5			0
+ROS1	4uxl	MR2_open	canonical	hydrophobic		GLY1952	4	G-rich loop	3.53			0
+ROS1	4uxl	MR2_open	canonical	hydrophobic		GLY1954	6	G-rich loop	3.85			0
+ROS1	4uxl	MR2_open	canonical	hydrophobic		VAL1959	11		3.57			0
+ROS1	4uxl	MR2_open	canonical	hydrophobic		ALA1978	15		3.83			0
+ROS1	4uxl	MR2_open	canonical	pication		LYS1980	17	catalytic Lys	4.16			0
+ROS1	4uxl	MR2_open	canonical	hydrophobic		LYS1980	17	catalytic Lys	3.3			0
+ROS1	4uxl	MR2_open	canonical	hydrophobic		LEU2026	45	gatekeeper	3.63			0
+ROS1	4uxl	MR2_open	canonical	hbond	protein_donor	MET2029	48	hinge	3.0	2.03	162.4	0
+ROS1	4uxl	MR2_open	canonical	hydrophobic		ASP2033	52		3.65			0
+ROS1	4uxl	MR2_open	canonical	pication		ARG2083	74		4.84			0
+ROS1	4uxl	MR2_open	canonical	hydrophobic		ARG2083	74		3.46			0
+ROS1	4uxl	MR2_open	canonical	hydrophobic		LEU2086	77		3.53			0
+ROS1	4uxl	MR2_open	canonical	hydrophobic		ASP2102	81	DFG	3.85			0
+EPHA3	2qoc	MR2_open	canonical	hbond	ligand_donor	ALA629	5	G-rich loop	2.56	1.85	128.0	1
+EPHA3	2qoc	MR2_open	canonical	hydrophobic		PHE632	8	G-rich loop	3.62			0
+EPHA3	2qoc	MR2_open	canonical	hydrophobic		VAL635	11		3.68			0
+EPHA3	2qoc	MR2_open	canonical	hydrophobic		ALA651	15		3.45			0
+EPHA3	2qoc	MR2_open	canonical	pication		LYS653	17	catalytic Lys	4.84			0
+EPHA3	2qoc	MR2_open	canonical	hydrophobic		LYS653	17	catalytic Lys	3.56			0
+EPHA3	2qoc	MR2_open	canonical	hydrophobic		MET674	28	aC-helix	3.37			0
+EPHA3	2qoc	MR2_open	canonical	hydrophobic		THR699	45	gatekeeper	3.58			0
+EPHA3	2qoc	MR2_open	canonical	hbond	protein_donor	MET702	48	hinge	2.99	2.04	154.4	0
+EPHA3	2qoc	MR2_open	canonical	hydrophobic		LEU753	77		3.33			0
+EPHA3	2qoc	MR2_open	canonical	hydrophobic		GLY766	83	DFG	3.83			0
+ZAP70	1u59	MR1_open	canonical	hydrophobic		LEU344	3	G-rich loop	3.64			0
+ZAP70	1u59	MR1_open	canonical	hydrophobic		PHE349	8	G-rich loop	3.47			0
+ZAP70	1u59	MR1_open	canonical	hydrophobic		VAL352	11		3.85			0
+ZAP70	1u59	MR1_open	canonical	hydrophobic		ALA367	15		3.96			0
+ZAP70	1u59	MR1_open	canonical	hydrophobic		LYS369	17	catalytic Lys	3.66			0
+ZAP70	1u59	MR1_open	canonical	hydrophobic		MET414	45	gatekeeper	3.7			0
+ZAP70	1u59	MR1_open	canonical	hbond	ligand_donor	ALA417	48	hinge	2.9	2.26	120.4	0
+ZAP70	1u59	MR1_open	canonical	hydrophobic		GLY420	51		3.95			0
+ZAP70	1u59	MR1_open	canonical	hydrophobic		PRO421	52		3.77			0
+ZAP70	1u59	MR1_open	canonical	hbond	ligand_donor	ARG465	74		2.79	1.94	144.8	1
+ZAP70	1u59	MR1_open	canonical	hydrophobic		LEU468	77		3.59			0
+ZAP70	1u59	MR1_open	canonical	hydrophobic		SER478	80		3.63			0
+ZAP70	1u59	MR1_open	canonical	hydrophobic		ASP479	81	DFG	3.88			0
+CLK2	6fyl	MR2_open	canonical	hydrophobic		LEU169	3	G-rich loop	3.81			0
+CLK2	6fyl	MR2_open	canonical	hydrophobic		GLY170	4	G-rich loop	3.22			0
+CLK2	6fyl	MR2_open	canonical	hbond	protein_donor	GLU171	5	G-rich loop	2.97	2.32	121.0	0
+CLK2	6fyl	MR2_open	canonical	hbond	ligand_donor	GLU171	5	G-rich loop	2.92	2.14	136.5	1
+CLK2	6fyl	MR2_open	canonical	hydrophobic		PHE174	8	G-rich loop	3.51			0
+CLK2	6fyl	MR2_open	canonical	hydrophobic		VAL177	11		3.52			0
+CLK2	6fyl	MR2_open	canonical	hydrophobic		ALA191	15		3.72			0
+CLK2	6fyl	MR2_open	canonical	pication		LYS193	17	catalytic Lys	4.66			0
+CLK2	6fyl	MR2_open	canonical	hydrophobic		LYS193	17	catalytic Lys	3.71			0
+CLK2	6fyl	MR2_open	canonical	pipi	T-shaped	PHE243	45	gatekeeper	5.18			0
+CLK2	6fyl	MR2_open	canonical	hydrophobic		PHE243	45	gatekeeper	3.31			0
+CLK2	6fyl	MR2_open	canonical	hbond	protein_donor	LEU246	48	hinge	3.3	2.4	147.6	0
+CLK2	6fyl	MR2_open	canonical	pication		LYS292	72		4.72			0
+CLK2	6fyl	MR2_open	canonical	hydrophobic		GLU294	74		3.37			0
+CLK2	6fyl	MR2_open	canonical	hydrophobic		LEU297	77		3.57			0
+CLK2	6fyl	MR2_open	canonical	hydrophobic		VAL326	80		3.49			0
+CLK2	6fyl	MR2_open	canonical	hydrophobic		ASP327	81	DFG	3.68			0
+JAK1	6n7a	MR1_open	canonical	pication		ARG879	1	G-rich loop	4.64			0
+JAK1	6n7a	MR1_open	canonical	hydrophobic		LEU881	3	G-rich loop	3.41			0
+JAK1	6n7a	MR1_open	canonical	hydrophobic		GLY884	6	G-rich loop	3.92			0
+JAK1	6n7a	MR1_open	canonical	hydrophobic		VAL889	11		3.08			0
+JAK1	6n7a	MR1_open	canonical	hydrophobic		LYS908	17	catalytic Lys	3.78			0
+JAK1	6n7a	MR1_open	canonical	hbond	ligand_donor	LEU959	48	hinge	3.19	2.45	129.3	0
+JAK1	6n7a	MR1_open	canonical	hydrophobic		GLY962	51		3.39			0
+JAK1	6n7a	MR1_open	canonical	hbond	ligand_donor	SER963	52		3.0	2.03	172.5	1
+JAK1	6n7a	MR1_open	canonical	hydrophobic		SER963	52		3.33			0
+JAK1	6n7a	MR1_open	canonical	hbond	ligand_donor	GLU966	55		3.3	2.36	163.6	1
+JAK1	6n7a	MR1_open	canonical	hbond	ligand_donor	GLU966	55		2.88	2.02	146.1	1
+JAK1	6n7a	MR1_open	canonical	hydrophobic		ARG1007	74		3.92			0
+JAK1	6n7a	MR1_open	canonical	hydrophobic		LEU1010	77		3.96			0
+AXL	5u6b	MR3_open	canonical	hydrophobic		LEU542	3	G-rich loop	3.4			0
+AXL	5u6b	MR3_open	canonical	hydrophobic		GLY543	4	G-rich loop	3.47			0
+AXL	5u6b	MR3_open	canonical	hydrophobic		VAL550	11		3.41			0
+AXL	5u6b	MR3_open	canonical	hydrophobic		ALA565	15		3.47			0
+AXL	5u6b	MR3_open	canonical	hbond	ligand_donor	PRO621	46	hinge	2.75	1.95	138.3	1
+AXL	5u6b	MR3_open	canonical	hydrophobic		PHE622	47	hinge	3.44			0
+AXL	5u6b	MR3_open	canonical	hydrophobic		MET623	48	hinge	3.85			0
+AXL	5u6b	MR3_open	canonical	hydrophobic		GLY626	51		3.71			0
+AXL	5u6b	MR3_open	canonical	hbond	protein_donor	ASP627	52		3.4	2.43	161.6	0
+AXL	5u6b	MR3_open	canonical	hydrophobic		SER630	55		3.38			0
+AXL	5u6b	MR3_open	canonical	hydrophobic		PHE631	56		3.66			0
+AXL	5u6b	MR3_open	canonical	hydrophobic		MET679	77		3.55			0
+TAOK3	6bdn	MR2_open	canonical	hydrophobic		ILE30	3	G-rich loop	3.39			0
+TAOK3	6bdn	MR2_open	canonical	hydrophobic		GLY31	4	G-rich loop	3.24			0
+TAOK3	6bdn	MR2_open	canonical	hydrophobic		GLY33	6	G-rich loop	3.62			0
+TAOK3	6bdn	MR2_open	canonical	hydrophobic		PHE35	8	G-rich loop	3.25			0
+TAOK3	6bdn	MR2_open	canonical	hydrophobic		VAL38	11		3.62			0
+TAOK3	6bdn	MR2_open	canonical	hydrophobic		ALA51	15		3.63			0
+TAOK3	6bdn	MR2_open	canonical	hbond	protein_donor	LYS53	17	catalytic Lys	2.78	1.86	160.6	0
+TAOK3	6bdn	MR2_open	canonical	pication		LYS53	17	catalytic Lys	4.05			0
+TAOK3	6bdn	MR2_open	canonical	hydrophobic		LYS53	17	catalytic Lys	3.44			0
+TAOK3	6bdn	MR2_open	canonical	hydrophobic		MET101	45	gatekeeper	3.67			0
+TAOK3	6bdn	MR2_open	canonical	hbond	protein_donor	CYS104	48	hinge	2.77	1.8	160.3	0
+TAOK3	6bdn	MR2_open	canonical	hydrophobic		SER107	51		3.03			0
+TAOK3	6bdn	MR2_open	canonical	hydrophobic		LEU154	77		3.33			0
+TAOK3	6bdn	MR2_open	canonical	hydrophobic		ASP165	81	DFG	3.52			0
+TAOK3	6bdn	MR2_open	canonical	pication		LYS310			4.2			0
+GSK3B	1j1b	MR2_open	canonical	hydrophobic		ILE562	3	G-rich loop	3.99			0
+GSK3B	1j1b	MR2_open	canonical	hydrophobic		GLY565	6	G-rich loop	3.73			0
+GSK3B	1j1b	MR2_open	canonical	hydrophobic		VAL570	11		3.61			0
+GSK3B	1j1b	MR2_open	canonical	pication		LYS585	17	catalytic Lys	5.35			0
+GSK3B	1j1b	MR2_open	canonical	pication		LYS585	17	catalytic Lys	3.91			0
+GSK3B	1j1b	MR2_open	canonical	hydrophobic		LYS585	17	catalytic Lys	3.74			0
+GSK3B	1j1b	MR2_open	canonical	hydrophobic		LEU632	45	gatekeeper	3.82			0
+GSK3B	1j1b	MR2_open	canonical	hbond	ligand_donor	TYR634	47	hinge	3.06	2.18	149.8	1
+GSK3B	1j1b	MR2_open	canonical	hbond	ligand_donor	VAL635	48	hinge	2.83	2.01	141.1	1
+GSK3B	1j1b	MR2_open	canonical	hbond	ligand_donor	PRO636	49		2.99	2.06	159.7	1
+GSK3B	1j1b	MR2_open	canonical	hydrophobic		THR638	52		3.54			0
+GSK3B	1j1b	MR2_open	canonical	hydrophobic		TYR640	54		3.35			0
+GSK3B	1j1b	MR2_open	canonical	hydrophobic		ARG641	55		3.51			0
+GSK3B	1j1b	MR2_open	canonical	hydrophobic		GLN685	74		3.07			0
+GSK3B	1j1b	MR2_open	canonical	hydrophobic		ASP700	81	DFG	3.65			0
+AURKC	9esa	MR2_open	canonical	hydrophobic		GLY50	4	G-rich loop	3.58			0
+AURKC	9esa	MR2_open	canonical	hbond	ligand_donor	LYS51	5	G-rich loop	2.91	1.94	173.5	1
+AURKC	9esa	MR2_open	canonical	pication		LYS53	7	G-rich loop	3.81			0
+AURKC	9esa	MR2_open	canonical	hydrophobic		LYS53	7	G-rich loop	3.72			0
+AURKC	9esa	MR2_open	canonical	hydrophobic		VAL57	11		3.31			0
+AURKC	9esa	MR2_open	canonical	pication		LYS72	17	catalytic Lys	3.95			0
+AURKC	9esa	MR2_open	canonical	hydrophobic		LYS72	17	catalytic Lys	3.24			0
+AURKC	9esa	MR2_open	canonical	hydrophobic		LEU120	45	gatekeeper	2.87			0
+AURKC	9esa	MR2_open	canonical	hbond	protein_donor	ALA123	48	hinge	3.03	2.21	137.8	0
+AURKC	9esa	MR2_open	canonical	hydrophobic		ALA123	48	hinge	3.97			0
+AURKC	9esa	MR2_open	canonical	hydrophobic		GLU127	52		3.79			0
+AURKC	9esa	MR2_open	canonical	hbond	protein_donor	ARG165	69		2.83	1.84	166.2	0
+AURKC	9esa	MR2_open	canonical	pication		ARG165	69		4.48			0
+AURKC	9esa	MR2_open	canonical	hydrophobic		GLU170	74		3.31			0
+AURKC	9esa	MR2_open	canonical	hydrophobic		LEU173	77		3.38			0
+AURKC	9esa	MR2_open	canonical	hydrophobic		ALA183	80		3.77			0
+AURKC	9esa	MR2_open	canonical	hydrophobic		SER188	85		3.94			0
+PKN1	4otg	MR4_open	canonical	hydrophobic		GLY628	4	G-rich loop	3.62			0
+PKN1	4otg	MR4_open	canonical	hbond	ligand_donor	ARG629	5	G-rich loop	2.77	1.82	164.4	1
+PKN1	4otg	MR4_open	canonical	hydrophobic		PHE632	8	G-rich loop	3.75			0
+PKN1	4otg	MR4_open	canonical	hydrophobic		VAL635	11		3.41			0
+PKN1	4otg	MR4_open	canonical	hydrophobic		ALA648	15		3.97			0
+PKN1	4otg	MR4_open	canonical	pication		LYS650	17	catalytic Lys	4.49			0
+PKN1	4otg	MR4_open	canonical	hydrophobic		LYS650	17	catalytic Lys	3.38			0
+PKN1	4otg	MR4_open	canonical	hydrophobic		MET701	45	gatekeeper	3.64			0
+PKN1	4otg	MR4_open	canonical	hbond	protein_donor	SER704	48	hinge	3.13	2.32	136.9	0
+PKN1	4otg	MR4_open	canonical	hbond	protein_donor	LYS748	72		3.18	2.25	152.5	0
+PKN1	4otg	MR4_open	canonical	pication		LYS748	72		5.29			0
+PKN1	4otg	MR4_open	canonical	hydrophobic		LEU753	77		3.33			0
+PKN1	4otg	MR4_open	canonical	hydrophobic		ASP764	81	DFG	3.58			0
+CASK	9m6g	MR1_open	canonical	hydrophobic		ILE18	3	G-rich loop	3.78			0
+CASK	9m6g	MR1_open	canonical	hydrophobic		GLY19	4	G-rich loop	3.2			0
+CASK	9m6g	MR1_open	canonical	hydrophobic		VAL26	11		3.28			0
+CASK	9m6g	MR1_open	canonical	hydrophobic		ALA39	15		3.46			0
+CASK	9m6g	MR1_open	canonical	hydrophobic		CYS66	28	aC-helix	3.77			0
+CASK	9m6g	MR1_open	canonical	hydrophobic		VAL75	36		3.35			0
+CASK	9m6g	MR1_open	canonical	pipi	offset	PHE91	45	gatekeeper	3.9			0
+CASK	9m6g	MR1_open	canonical	hydrophobic		PHE91	45	gatekeeper	3.16			0
+CASK	9m6g	MR1_open	canonical	hbond	protein_donor	MET94	48	hinge	3.04	2.04	168.4	0
+CASK	9m6g	MR1_open	canonical	hydrophobic		ALA97	51		3.67			0
+CASK	9m6g	MR1_open	canonical	hbond	protein_donor	ASP98	52		2.98	2.09	145.7	0
+CASK	9m6g	MR1_open	canonical	pipi	T-shaped	HIS145	74		5.11			0
+CASK	9m6g	MR1_open	canonical	hydrophobic		HIS145	74		3.73			0
+CASK	9m6g	MR1_open	canonical	hydrophobic		LEU148	77		3.22			0
+CASK	9m6g	MR1_open	canonical	hydrophobic		GLY161	80		3.34			0
+CASK	9m6g	MR1_open	canonical	hydrophobic		GLY162	81	DFG	3.72			0
+CASK	9m6g	MR1_open	canonical	hydrophobic		PHE163	82	DFG	3.74			0
+FGFR4	4qq5	MR1_open	canonical	hydrophobic		LEU478	3	G-rich loop	3.26			0
+FGFR4	4qq5	MR1_open	canonical	hydrophobic		GLY479	4	G-rich loop	2.96			0
+FGFR4	4qq5	MR1_open	canonical	hbond	protein_donor	PHE483	8	G-rich loop	2.72	1.79	150.7	0
+FGFR4	4qq5	MR1_open	canonical	pipi	T-shaped	PHE483	8	G-rich loop	4.75			0
+FGFR4	4qq5	MR1_open	canonical	hydrophobic		PHE483	8	G-rich loop	3.55			0
+FGFR4	4qq5	MR1_open	canonical	hydrophobic		VAL486	11		3.45			0
+FGFR4	4qq5	MR1_open	canonical	hydrophobic		ALA506	15		3.82			0
+FGFR4	4qq5	MR1_open	canonical	hbond	ligand_donor	GLU556	46	hinge	2.98	2.04	162.2	1
+FGFR4	4qq5	MR1_open	canonical	hydrophobic		GLY561	51		3.32			0
+FGFR4	4qq5	MR1_open	canonical	hydrophobic		ARG621	74		3.53			0
+FGFR4	4qq5	MR1_open	canonical	hydrophobic		LEU624	77		3.39			0
+FGFR4	4qq5	MR1_open	canonical	hydrophobic		PHE636	82	DFG	3.9			0
+MARK4	8xfl	MR2_open	non-canonical	hydrophobic		ILE62	3	G-rich loop	3.28			0
+MARK4	8xfl	MR2_open	non-canonical	hydrophobic		VAL70	11		3.56			0
+MARK4	8xfl	MR2_open	non-canonical	hbond	ligand_donor	TYR134	47	hinge	3.13	2.17	171.1	1
+MARK4	8xfl	MR2_open	non-canonical	hydrophobic		GLY138	51		3.76			0
+MARK4	8xfl	MR2_open	non-canonical	pication		LYS180	72		4.87			0
+MARK4	8xfl	MR2_open	non-canonical	hydrophobic		LYS180	72		3.49			0
+MARK4	8xfl	MR2_open	non-canonical	hydrophobic		GLU182	74		3.95			0
+MARK4	8xfl	MR2_open	non-canonical	hydrophobic		ASN183	75		3.32			0
+MARK4	8xfl	MR2_open	non-canonical	hydrophobic		ALA195	80		3.65			0
+MARK4	8xfl	MR2_open	non-canonical	hydrophobic		ASP196	81	DFG	3.81			0
+MARK4	8xfl	MR2_open	non-canonical	pipi	T-shaped	PHE203			5.26			0
+MARK4	8xfl	MR2_open	non-canonical	hydrophobic		PHE203			3.36			0
+MARK4	8xfl	MR2_open	non-canonical	hydrophobic		THR204			3.59			0
+BMX	8x2a	MR2_open	non-canonical	pication		LYS421	1	G-rich loop	5.01			0
+BMX	8x2a	MR2_open	non-canonical	hydrophobic		LEU423	3	G-rich loop	3.42			0
+BMX	8x2a	MR2_open	non-canonical	hydrophobic		GLY424	4	G-rich loop	3.79			0
+BMX	8x2a	MR2_open	non-canonical	hydrophobic		VAL431	11		3.78			0
+BMX	8x2a	MR2_open	non-canonical	hydrophobic		ALA443	15		3.53			0
+BMX	8x2a	MR2_open	non-canonical	hbond	ligand_donor	TYR491	47	hinge	3.3	2.34	172.1	1
+BMX	8x2a	MR2_open	non-canonical	hydrophobic		TYR491	47	hinge	3.32			0
+BMX	8x2a	MR2_open	non-canonical	hbond	ligand_donor	SER493	49		3.07	2.12	167.7	1
+BMX	8x2a	MR2_open	non-canonical	hydrophobic		GLY495	51		3.81			0
+BMX	8x2a	MR2_open	non-canonical	hbond	protein_donor	CYS496	52		3.06	2.05	175.6	0
+BMX	8x2a	MR2_open	non-canonical	hydrophobic		ASN499	55		3.53			0
+BMX	8x2a	MR2_open	non-canonical	hydrophobic		TYR500	56		3.93			0
+BMX	8x2a	MR2_open	non-canonical	hydrophobic		LEU543	77		3.44			0
+PTK2B	8xox	MR2_open	non-canonical	hydrophobic		LEU431	3	G-rich loop	3.25			0
+PTK2B	8xox	MR2_open	non-canonical	hydrophobic		PHE435	7	G-rich loop	3.42			0
+PTK2B	8xox	MR2_open	non-canonical	pipi	T-shaped	PHE436	8	G-rich loop	4.99			0
+PTK2B	8xox	MR2_open	non-canonical	hydrophobic		PHE436	8	G-rich loop	3.74			0
+PTK2B	8xox	MR2_open	non-canonical	hydrophobic		VAL439	11		3.43			0
+PTK2B	8xox	MR2_open	non-canonical	hydrophobic		ALA455	15		3.46			0
+PTK2B	8xox	MR2_open	non-canonical	pication		LYS457	17	catalytic Lys	5.76			0
+PTK2B	8xox	MR2_open	non-canonical	pication		LYS457	17	catalytic Lys	4.88			0
+PTK2B	8xox	MR2_open	non-canonical	hydrophobic		MET502	45	gatekeeper	3.73			0
+PTK2B	8xox	MR2_open	non-canonical	hydrophobic		GLY508	51		3.58			0
+PTK2B	8xox	MR2_open	non-canonical	hydrophobic		LEU556	77		3.45			0
+PTK2B	8xox	MR2_open	non-canonical	hydrophobic		ASP567	81	DFG	3.81			0
+PTK2B	8xox	MR2_open	non-canonical	hydrophobic		LEU570	84		3.96			0
+INSR	3eta	MR3_open	non-canonical	hydrophobic		LEU1002	3	G-rich loop	3.26			0
+INSR	3eta	MR3_open	non-canonical	hbond	ligand_donor	GLY1003	4	G-rich loop	3.12	2.22	153.1	1
+INSR	3eta	MR3_open	non-canonical	hydrophobic		GLY1003	4	G-rich loop	3.88			0
+INSR	3eta	MR3_open	non-canonical	hbond	ligand_donor	GLN1004	5	G-rich loop	2.82	1.86	170.9	1
+INSR	3eta	MR3_open	non-canonical	hydrophobic		VAL1010	11		3.55			0
+INSR	3eta	MR3_open	non-canonical	hydrophobic		ALA1028	15		3.7			0
+INSR	3eta	MR3_open	non-canonical	halogen		GLU1047	24	aC-helix	3.48		153.2	0
+INSR	3eta	MR3_open	non-canonical	hydrophobic		VAL1060	36		3.91			0
+INSR	3eta	MR3_open	non-canonical	hydrophobic		MET1076	45	gatekeeper	3.67			0
+INSR	3eta	MR3_open	non-canonical	halogen		GLU1077	46	hinge	3.37		156.5	0
+INSR	3eta	MR3_open	non-canonical	hydrophobic		GLY1082	51		3.56			0
+INSR	3eta	MR3_open	non-canonical	hydrophobic		MET1139	77		3.66			0
+INSR	3eta	MR3_open	non-canonical	pipi	T-shaped	PHE1151	82	DFG	5.11			0
+INSR	3eta	MR3_open	non-canonical	hydrophobic		PHE1151	82	DFG	3.71			0
+INSR	3eta	MR3_open	non-canonical	hydrophobic		ARG1155			3.69			0
+INSR	3eta	MR1_open	non-canonical	hydrophobic		LEU1002	3	G-rich loop	3.29			0
+INSR	3eta	MR1_open	non-canonical	hydrophobic		GLY1003	4	G-rich loop	3.49			0
+INSR	3eta	MR1_open	non-canonical	hydrophobic		VAL1010	11		3.93			0
+INSR	3eta	MR1_open	non-canonical	hydrophobic		ALA1028	15		3.58			0
+INSR	3eta	MR1_open	non-canonical	hbond	ligand_donor	ALA1080	49		2.84	1.88	173.7	0
+INSR	3eta	MR1_open	non-canonical	hydrophobic		GLY1082	51		3.89			0
+INSR	3eta	MR1_open	non-canonical	hydrophobic		SER1086	55		3.16			0
+INSR	3eta	MR1_open	non-canonical	hydrophobic		TYR1087	56		3.97			0
+INSR	3eta	MR1_open	non-canonical	hydrophobic		MET1139	77		3.78			0
+INSR	3eta	MR1_open	non-canonical	pipi	T-shaped	PHE1151	82	DFG	4.77			0
+INSR	3eta	MR1_open	non-canonical	hydrophobic		PHE1151	82	DFG	3.19			0
+INSR	3eta	MR1_open	non-canonical	pication		ARG1155			5.65			0
+INSR	3eta	MR1_open	non-canonical	hydrophobic		ARG1155			3.75			0
+CDK16	9r2i	MR2_open	non-canonical	hydrophobic		LEU171	3	G-rich loop	3.5			0
+CDK16	9r2i	MR2_open	non-canonical	hydrophobic		GLY172	4	G-rich loop	3.48			0
+CDK16	9r2i	MR2_open	non-canonical	hbond	ligand_donor	GLU173	5	G-rich loop	2.48	1.6	148.7	1
+CDK16	9r2i	MR2_open	non-canonical	pipi	T-shaped	TYR176	8	G-rich loop	5.03			0
+CDK16	9r2i	MR2_open	non-canonical	hydrophobic		TYR176	8	G-rich loop	3.62			0
+CDK16	9r2i	MR2_open	non-canonical	hydrophobic		VAL179	11		3.27			0
+CDK16	9r2i	MR2_open	non-canonical	hydrophobic		ALA192	15		3.86			0
+CDK16	9r2i	MR2_open	non-canonical	pication		LYS194	17	catalytic Lys	4.77			0
+CDK16	9r2i	MR2_open	non-canonical	pipi	T-shaped	PHE240	45	gatekeeper	5.49			0
+CDK16	9r2i	MR2_open	non-canonical	hydrophobic		PHE240	45	gatekeeper	3.61			0
+CDK16	9r2i	MR2_open	non-canonical	pication		LYS288	72		4.52			0
+CDK16	9r2i	MR2_open	non-canonical	hydrophobic		LYS288	72		3.64			0
+CDK16	9r2i	MR2_open	non-canonical	hydrophobic		GLN290	74		3.65			0
+CDK16	9r2i	MR2_open	non-canonical	hydrophobic		LEU293	77		3.93			0
+CDK16	9r2i	MR2_open	non-canonical	hydrophobic		ALA303	80		3.75			0

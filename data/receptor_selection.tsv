@@ -1,0 +1,333 @@
+kinase_name	kinase_full	kinase_ID	structure_ID	pdb	alt	chain	role	tier	DFG	aC_helix	resolution	quality_score	ligand
+AAK1	AP2 associated kinase 1	277	6677	5l4q	B	A	DFG-in	2	in	in	1.97	9.7	LKB
+ABL1	ABL proto-oncogene 1, non-receptor tyrosine kinase	392	1090	2f4j		A	DFG-in	1	in	in	1.91	8	VX6
+ABL1	ABL proto-oncogene 1, non-receptor tyrosine kinase	392	1047	3qri	B	A	DFG-out	1	out	in	2.1	8	919
+ABL2	ABL proto-oncogene 2, non-receptor tyrosine kinase	393	109	3gvu	B	A	DFG-out	2	out	in	2.05	9.8	STI
+ACVR1	activin A receptor type I	516	11734	6szm	A	B	DFG-in	1	in	in	1.42	8	M2Z
+ACVR2A	activin A receptor type IIA	523	2677	3soc	A	B	DFG-in	1	in	in	1.95	8	GVD
+ACVR2B	activin A receptor type IIB	524	2940	2qlu		A	DFG-in	1	in	in	2	8	ADE
+ACVRL1	activin A receptor type IL	518	1273	3my0		B	DFG-in	2	in	in	2.65	9	LDN
+AKT1	v-akt murine thymoma viral oncogene homolog 1	1	2543	4gv1	A	A	DFG-in	1	in	in	1.49	8	0XZ
+AKT1	v-akt murine thymoma viral oncogene homolog 1	1	10914	6hhj		A	DFG-out	1	out	out	2.3	6.8	G4H
+AKT2	v-akt murine thymoma viral oncogene homolog 2	2	1906	1o6l		A	DFG-in	1	in	in	1.6	8	ANP
+ALK	anaplastic lymphoma receptor tyrosine kinase	396	6392	4z55	B	A	DFG-in	1	in	in	1.55	8	4LO
+ANTXR1	Anthrax toxin receptor 1	96	14592	7z87	A	A	DFG-in	1	in	in	2.91	6.8	1IX
+ARAF	A-Raf proto-oncogene, serine/threonine kinase	508	15960	9zdq	A	A	DFG-in	1	in	in	2.51	8	29L
+ATM	Serine-protein kinase ATM	94	14990	8oxq		A	DFG-in	1	in	in	2.5	7.2	ANP
+ATR	Serine/threonine-protein kinase ATR	95	15654	9zcy		A	DFG-in	1	in	in	2.5	7.2	ANP
+AURKA	aurora kinase A	259	12658	6vpm	B	A	DFG-in	1	in	in	1.58	8	AMP
+AURKA	aurora kinase A	259	12657	6vpj	A	A	DFG-out	1	out	in	2.1	8	ANP
+AURKC	aurora kinase C	260	15568	9esa	B	A	DFG-in	1	in	in	2.8	8	0
+AXL	AXL receptor tyrosine kinase	398	8257	5u6b		C	DFG-in	1	in	out	2.84	8	7YS
+BMP2K	BMP2 inducible kinase	278	6434	5i3o		B	DFG-in	1	in	in	2.4	8	IDV
+BMPR1B	bone morphogenetic protein receptor type 1B	520	1500	3mdy	B	C	DFG-in	2	in	in	2.05	9.6	LDN
+BMPR2	bone morphogenetic protein receptor type II	526	13794	6unp	B	A	DFG-in	2	in	in	2.3	7.6	ADP
+BMX	BMX non-receptor tyrosine kinase	472	15130	8x2a	B	A	DFG-in	1	in	out	1.3	8	LTJ
+BRAF	B-Raf proto-oncogene, serine/threonine kinase	509	15365	9bfb	A	A	DFG-in	1	in	out	1.92	8	A1AN9
+BRAF	B-Raf proto-oncogene, serine/threonine kinase	509	14630	8c7x	A	A	DFG-out	1	out	out	1.65	7.2	TXV
+BTK	Bruton tyrosine kinase	473	10627	6di1	B	A	DFG-in	1	in	out	1.1	8	GJD
+BUB1	BUB1 mitotic checkpoint serine/threonine kinase	262	10807	6f7b	B	A	DFG-in	1	in	in	2	7.6	CVQ
+CAMK1	calcium/calmodulin-dependent protein kinase I	109	4848	4fg7		A	DFG-in	1	in	in	2.7	8	ATP
+CAMK1D	calcium/calmodulin dependent protein kinase ID	110	11939	6t6f	A	A	DFG-in	2	in	out	1.97	9.4	MMW
+CAMK1G	calcium/calmodulin dependent protein kinase IG	111	1218	2jam	A	A	DFG-in	2	in	out	1.7	9.5	J60
+CAMK2A	calcium/calmodulin-dependent protein kinase II alpha	113	13062	7kl1		B	DFG-in	1	in	in	2.4	8	ATP
+CAMK2D	calcium/calmodulin-dependent protein kinase II delta	115	2137	2wel	B	A	DFG-in	1	in	in	1.9	8	K88
+CAMKK1	calcium/calmodulin-dependent protein kinase kinase 1, alpha	266	9708	6cd6	B	D	DFG-out	2	out	in	2.2	7.7	DXV
+CAMKK2	calcium/calmodulin-dependent protein kinase kinase 2, beta	265	15004	8tuc	B	A	DFG-in	1	in	in	1.5	8	O7I
+CASK	calcium/calmodulin-dependent serine protein kinase (MAGUK family)	139	3819	3c0i	B	A	DFG-in	1	in	in	1.85	8	3AM
+CASK	calcium/calmodulin-dependent serine protein kinase (MAGUK family)	139	16103	9m6g	A	A	DFG-out	1	out	in	1.7	8	ANP
+CDC42BPB	CDC42 binding protein kinase beta	7	9578	5ote		A	DFG-in	1	in	in	1.68	8	AQE
+CDC7	cell division cycle 7	267	13841	6ya6	B	A	DFG-in	1	in	in	1.44	8	0SX
+CDK1	cyclin-dependent kinase 1	197	10776	6gu2	B	A	DFG-in	1	in	in	2	8	F9Z
+CDK12	cyclin-dependent kinase 12	209	10578	6ckx		A	DFG-in	1	in	in	2.8	8	8M1
+CDK13	cyclin-dependent kinase 13	208	13544	7nxj		A	DFG-in	1	in	in	2.36	8	5I1
+CDK16	cyclin-dependent kinase 16	210	15481	9r2i		C	DFG-in	2	in	in	3.3	8	AGS
+CDK16	cyclin-dependent kinase 16	210	7273	5g6v		A	DFG-out	2	out	in	2.2	8.5	919
+CDK2	cyclin-dependent kinase 2	198	11214	6q4g	A	A	DFG-in	1	in	out	0.98	8	HJK
+CDK4	cyclin-dependent kinase 4	201	14485	7sj3		A	DFG-in	1	in	in	2.51	8	6ZV
+CDK5	cyclin-dependent kinase 5	203	2781	4au8	B	B	DFG-in	1	in	in	1.9	8	Z3R
+CDK6	cyclin-dependent kinase 6	202	12646	6oqo		A	DFG-in	1	in	out	1.977	8	N1J
+CDK6	cyclin-dependent kinase 6	202	2806	1g3n		A	DFG-out	1	out	out	2.9	7.6	0
+CDK7	cyclin-dependent kinase 7	204	13277	7b5q	A	J	DFG-in	1	in	in	2.5	8	I74
+CDK8	cyclin-dependent kinase 8	205	8314	5xs2	B	A	DFG-in	1	in	in	2.04	8	8D6
+CDK8	cyclin-dependent kinase 8	205	3845	4f6w		A	DFG-out	1	out	in	2.39	8	0SS
+CDK9	cyclin-dependent kinase 9	207	2236	3blr		A	DFG-in	1	in	in	2.8	8	CPB
+CDKL2	cyclin dependent kinase like 2	218	962	4aaa	B	A	DFG-in	2	in	out	1.53	9.1	DKI
+CDKL5	cyclin dependent kinase like 5	216	15440	9epu		A	DFG-in	2	in	in	2.6	9.2	A1H6P
+CHEK1	checkpoint kinase 1	121	1635	3pa3	B	A	DFG-in	1	in	in	1.4	8	C70
+CHEK2	checkpoint kinase 2	168	4774	2ycf	B	A	DFG-in	1	in	in	1.77	8	YCF
+CLK1	CDC like kinase 1	223	9895	6ft8	A	A	DFG-in	1	in	in	1.45	8	E6T
+CLK2	CDC like kinase 2	224	10403	6fyl	A	A	DFG-in	1	in	in	1.95	8	3NG
+CLK3	CDC like kinase 3	225	11406	6fyr	B	A	DFG-in	1	in	in	1.42	8	EAQ
+CLK4	CDC like kinase 4	226	10510	6fyv	B	A	DFG-in	1	in	in	2.46	8	3NG
+COQ8A	Atypical kinase COQ8A, mitochondrial	70	14588	7udq		A	DFG-in	1	in	in	1.9	7.6	MVS
+CSF1R	colony stimulating factor 1 receptor	449	11905	6t2w		A	DFG-out	1	out	in	1.7	8	M9T
+CSK	c-src tyrosine kinase	402	2941	3d7t		A	DFG-in	2	in	in	2.9	7.2	STU
+CSNK1A1	casein kinase 1 alpha 1	184	10560	6gzd	A	A	DFG-in	1	in	in	2.28	8	LCI
+CSNK1D	casein kinase 1 delta	186	15456	9six	B	A	DFG-in	1	in	in	1.23	8	A1JOB
+CSNK1E	casein kinase 1 epsilon	187	1727	4hok		M	DFG-in	2	in	in	2.77	9	0
+CSNK1E	casein kinase 1 epsilon	187	1722	4hni		A	DFG-out	2	out	in	2.74	8.8	16W
+CSNK1G1	casein kinase 1 gamma 1	190	5566	2cmw	B	A	DFG-in	2	in	in	1.75	9.6	OLP
+CSNK1G3	casein kinase 1 gamma 3	189	2226	4g17		A	DFG-in	1	in	in	2.1	8	0VN
+CSNK2A1	casein kinase 2 alpha 1	221	5429	3war	A	A	DFG-in	1	in	in	1.04	8	NIO
+CSNK2A2	casein kinase 2 alpha 2	222	12445	6tgu	B	A	DFG-in	1	in	in	0.83	8	N92
+DAPK1	death-associated protein kinase 1	140	5678	2w4j	A	A	DFG-in	1	in	in	1.3	8	ADP
+DAPK2	death-associated protein kinase 2	142	1132	2cke		B	DFG-in	1	in	in	2.8	8	IQU
+DAPK3	death-associated protein kinase 3	141	6164	5a6n	A	A	DFG-in	1	in	in	1.7	8	U7E
+DCLK1	doublecortin like kinase 1	145	12799	6kyq	A	A	DFG-in	1	in	in	2.141	8	0
+DDR1	discoidin domain receptor tyrosine kinase 1	404	14256	5say		A	DFG-out	1	out	in	2.19	7.6	1IJ
+DDR2	discoidin domain receptor tyrosine kinase 2	405	10725	6fer		K	DFG-out	1	out	out	2.87	7.6	D6Q
+DMPK	dystrophia myotonica protein kinase	5	1901	2vd5		A	DFG-in	2	in	in	2.8	9.4	BI8
+DYRK1A	dual specificity tyrosine phosphorylation regulated kinase 1A	227	11418	6s14	A	A	DFG-in	1	in	in	1.05	8	KQW
+DYRK1B	dual specificity tyrosine phosphorylation regulated kinase 1B	228	15180	8c2z	A	A	DFG-in	1	in	in	1.91	8	QS0
+DYRK2	dual specificity tyrosine phosphorylation regulated kinase 2	230	7122	5lxc	A	A	DFG-in	1	in	in	2.15	8	7AA
+DYRK3	dual specificity tyrosine phosphorylation regulated kinase 3	229	9876	5y86		A	DFG-in	1	in	in	1.9	8	HRM
+EGFR	epidermal growth factor receptor	406	14462	8a27	A	A	DFG-in	1	in	out	1.07	8	KY9
+EGFR	epidermal growth factor receptor	406	6378	5hg8	B	A	DFG-out	1	out	out	1.42	8	634
+EIF2AK2	eukaryotic translation initiation factor 2 alpha kinase 2	310	14954	8qel		B	DFG-in	1	in	in	2.451	8	UH3
+EIF2AK3	eukaryotic translation initiation factor 2 alpha kinase 3	309	6844	4x7l	A	A	DFG-out	1	out	out	1.9	7.2	3Z4
+EIF2AK4-b	eukaryotic translation initiation factor 2 alpha kinase 4 (2nd domain)	307	16226	9yak		A	DFG-in	1	in	out	2.98	8	0
+EPHA2	EPH receptor A2	410	8071	5nkf	B	A	DFG-in	1	in	in	1.1	8	8ZN
+EPHA2	EPH receptor A2	410	7183	5ia5	B	A	DFG-out	1	out	in	1.78	8	GV0
+EPHA3	EPH receptor A3	412	2882	2qoc	A	A	DFG-in	1	in	in	1.25	8	ANP
+EPHA5	EPH receptor A5	414	3412	2r2p	A	A	DFG-in	1	in	in	2.4	8	0
+EPHA7	EPH receptor A7	415	13791	7eed		A	DFG-in	2	in	in	3.05	8	0
+EPHA7	EPH receptor A7	415	1	3dko	A	A	DFG-out	2	out	in	2	8.1	IHZ
+EPHA8	EPH receptor A8	416	1251	3kul	A	A	DFG-in	1	in	in	2.15	8	0
+EPHB1	EPH receptor B1	417	7582	5mja		A	DFG-in	1	in	in	2.14	8	7O3
+EPHB3	EPH receptor B3	419	6937	5l6p		A	DFG-na	2	out-like	in	2.26	8.8	6P8
+EPHB4	EPH receptor B4	420	10337	6fnk	B	A	DFG-in	1	in	in	1.05	8	DXK
+EPHB4	EPH receptor B4	420	10333	6fni	B	A	DFG-out	1	out	in	1.47	7.6	DXH
+ERBB2	erb-b2 receptor tyrosine kinase 2	407	14320	7pcd	A	A	DFG-in	1	in	in	1.77	8	70I
+ERBB3	erb-b2 receptor tyrosine kinase 3	408	1940	4otw		A	DFG-in	1	in	out	2.51	8	DB8
+ERBB4	erb-b2 receptor tyrosine kinase 4	409	2819	3bbt		D	DFG-in	1	in	out	2.8	8	FMM
+ERN1	endoplasmic reticulum to nucleus signaling 1	273	13911	7bmk	A	A	DFG-in	1	in	in	1.85	8	U4N
+FES	FES proto-oncogene, tyrosine kinase	427	2808	3cbl	A	A	DFG-in	1	in	in	1.75	8	STU
+FGFR1	fibroblast growth factor receptor 1	428	6461	5ew8	B	A	DFG-in	1	in	in	1.63	8	5SF
+FGFR2	fibroblast growth factor receptor 2	430	481	4j99	B	D	DFG-in	1	in	in	1.85	8	ACP
+FGFR3	fibroblast growth factor receptor 3	429	15205	8udu	A	A	DFG-in	1	in	in	1.737	8	WIQ
+FGFR4	fibroblast growth factor receptor 4	431	13506	7dtz		A	DFG-in	1	in	in	2.01	8	HHL
+FGFR4	fibroblast growth factor receptor 4	431	921	4qq5		A	DFG-out	1	out	in	2.2	8	37O
+FGR	FGR proto-oncogene, Src family tyrosine kinase	460	14563	7uy0	B	A	DFG-in	1	in	out	2.55	8	VSE
+FLT1	fms related tyrosine kinase 1	483	3837	3hng	A	A	DFG-out	1	out	in	2.7	7.6	8ST
+FLT3	fms related tyrosine kinase 3	450	10786	6il3	B	A	DFG-out	1	out	in	2.5	7.2	A9R
+FYN	FYN proto-oncogene, Src family tyrosine kinase	461	1941	2dq7		X	DFG-in	1	in	in	2.8	8	STU
+GAK	cyclin G associated kinase	279	10329	5y80	A	A	DFG-in	1	in	in	2.5	8	IRE
+GRK2	adrenergic, beta, receptor kinase 1	11	1705	3v5w	A	A	DFG-in	1	in	in	2.07	8	8PR
+GRK5	G protein-coupled receptor kinase 5	14	3275	4tnd		A	DFG-in	1	in	in	1.8	8	ANP
+GRK6	G protein-coupled receptor kinase 6	15	417	2acx		B	DFG-in	1	in	in	2.6	8	ANP
+GSK3A	glycogen synthase kinase 3 alpha	237	14780	7sxf	B	A	DFG-in	2	in	in	1.94	9	6VL
+GSK3B	glycogen synthase kinase 3 beta	238	657	1j1b		B	DFG-in	1	in	in	1.8	8	ANP
+HASPIN	germ cell associated 2 (haspin)	268	3800	4qtc	B	A	DFG-in	1	in	in	1.4	8	38Z
+HCK	HCK proto-oncogene, Src family tyrosine kinase	465	8567	5h0b		A	DFG-in	1	in	out	1.65	8	OOQ
+HIPK2	homeodomain interacting protein kinase 2	233	13393	7ncf		A	DFG-in	1	in	in	2.72	8	U82
+HIPK3	homeodomain interacting protein kinase 3	232	13997	7o7j		A	DFG-in	2	in	out	2.81	9.6	6ZV
+IGF1R	insulin like growth factor 1 receptor	432	7096	5fxs	A	A	DFG-in	1	in	in	1.9	8	OZN
+IGF1R	insulin like growth factor 1 receptor	432	14902	8pyn	A	A	DFG-out	1	out	in	1.71	7.2	ICV
+IKBKB	inhibitor of kappa light polypeptide gene enhancer in B-cells, kinase beta	270	293	4kik	B	B	DFG-in	1	in	in	2.83	8	KSA
+ILK	integrin linked kinase	497	15990	9d5f		A	DFG-na	1	out-like	out	1.5	8	DB8
+INSR	insulin receptor	433	6522	5hhw	B	A	DFG-in	1	in	in	1.79	8	60O
+INSR	insulin receptor	433	579	3eta	B	A	DFG-out	1	out	in	2.6	7.2	351
+INSRR	insulin receptor-related receptor	434	14611	7tym		A	DFG-in	2	in	out	3.4	4	0
+IRAK1	interleukin 1 receptor associated kinase 1	486	8698	6bfn	A	A	DFG-in	1	in	in	2.26	8	DL1
+IRAK4	interleukin 1 receptor associated kinase 4	489	10889	6ege	B	D	DFG-in	1	in	in	1.4	8	DL1
+ITK	IL2 inducible T-cell kinase	474	81	4hcu		A	DFG-in	1	in	out	1.43	8	13L
+JAK1	Janus kinase 1	435	11015	6n7a	A	B	DFG-in	1	in	in	1.33	8	KEV
+JAK1-b	Janus kinase 1 (2nd domain)	438	1420	4l00	B	A	DFG-in	1	in	in	1.8	8	0
+JAK2	Janus kinase 2	436	13855	7ree	A	A	DFG-in	1	in	in	1.38	8	4LY
+JAK2-b	Janus kinase 2 (2nd domain)	439	6524	5i4n	B	A	DFG-in	1	in	in	1.54	8	ATP
+JAK3	Janus kinase 3	437	7115	5lwm	A	A	DFG-in	1	in	in	1.55	8	79T
+KDR	kinase insert domain receptor	485	5331	3vhe		A	DFG-out	1	out	in	1.55	8	42Q
+KIT	KIT proto-oncogene receptor tyrosine kinase	451	15113	8pqd	A	A	DFG-in	1	in	in	1.5	8	9VV
+KIT	KIT proto-oncogene receptor tyrosine kinase	451	11469	6mob	A	A	DFG-out	1	out	in	1.8	8	JWY
+KSR1	Kinase suppressor of ras 1	506	12855	7juw		B	DFG-in	1	in	out	2.88	8	ANP
+KSR2	kinase suppressor of ras 2	507	12822	7jur		B	DFG-in	1	in	out	2.82	8	ANP
+LCK	LCK proto-oncogene, Src family tyrosine kinase	466	2291	1qpc		A	DFG-in	1	in	in	1.6	8	ANP
+LCK	LCK proto-oncogene, Src family tyrosine kinase	466	2290	2pl0		A	DFG-out	1	out	in	2.8	7.6	STI
+LIMK1	LIM domain kinase 1	490	6598	5hvj	B	A	DFG-in	1	in	in	2.2	8	ANP
+LIMK2	LIM domain kinase 2	491	14861	8wsw	B	A	DFG-in	1	in	out	2.5	8	LH0
+LIMK2	LIM domain kinase 2	491	2475	4tpt		B	DFG-out	1	out	out	2.6	7.6	35H
+LRRK2	leucine-rich repeat kinase 2	495	15050	8tzc		A	DFG-in	2	in	out	2.7	2.8	0
+LRRK2	leucine-rich repeat kinase 2	495	15058	8tyq	A	A	DFG-out	2	out	out	2.99	2.8	T3X
+LYN	LYN proto-oncogene, Src family tyrosine kinase	467	8271	5xy1		A	DFG-in	1	in	in	2.7	8	8H0
+MAP2K1	mitogen-activated protein kinase kinase 1	383	13397	7b7r		A	DFG-in	1	in	out	1.7	8	ANP
+MAP2K2	mitogen-activated protein kinase kinase 2	384	16256	21pa		A	DFG-in	2	in	out	3.15	8	ANP
+MAP2K4	mitogen-activated protein kinase kinase 4	387	2830	3aln		B	DFG-in	1	in	out	2.3	8	ANP
+MAP2K6	mitogen-activated protein kinase kinase 6	386	14994	8pm3		A	DFG-na	1	out-like	in	2	8	ZLE
+MAP2K7	mitogen-activated protein kinase kinase 7	389	12681	6yg3	B	A	DFG-in	1	in	in	2.05	8	6HF
+MAP3K12	mitogen-activated protein kinase kinase kinase 12	498	6157	5cen	A	A	DFG-in	1	in	in	1.7	8	0
+MAP3K14	mitogen-activated protein kinase kinase kinase 14	391	12450	6z1t	A	A	DFG-in	1	in	in	2.31	8	Q55
+MAP3K2	mitogen-activated protein kinase kinase kinase 2	351	16034	9p6a		A	DFG-out	1	out	in	2.4	8	0LI
+MAP3K20	Mitogen-activated protein kinase kinase kinase MLT	505	9448	5x5o	B	A	DFG-in	1	in	out	1.87	8	7Z0
+MAP3K5	mitogen-activated protein kinase kinase kinase 5	345	10572	6e2n		B	DFG-in	1	in	in	2.1	8	KK8
+MAP3K7	mitogen-activated protein kinase kinase kinase 7	504	6886	5jga		A	DFG-in	2	in	in	2	9.5	6KC
+MAP3K7	mitogen-activated protein kinase kinase kinase 7	504	1888	4o91		A	DFG-out	2	out	in	2.39	7.2	NG2
+MAP3K8	mitogen-activated protein kinase kinase kinase 8	390	429	4y85		B	DFG-in	2	in	in	2.33	8.4	499
+MAP3K9	mitogen-activated protein kinase kinase kinase 9	500	3839	3dtc		A	DFG-in	1	in	out	2.6	8	VIN
+MAP4K1	mitogen-activated protein kinase kinase kinase kinase 1	358	15777	9czx		A	DFG-in	1	in	in	1.464	8	A1A1B
+MAP4K3	mitogen-activated protein kinase kinase kinase kinase 3	356	7133	5j5t		A	DFG-in	2	in	in	2.85	9.7	6G2
+MAP4K4	mitogen-activated protein kinase kinase kinase kinase 4	359	2750	4obp	A	A	DFG-in	1	in	in	2.27	8	2QU
+MAP4K4	mitogen-activated protein kinase kinase kinase kinase 4	359	6344	4u3y	A	B	DFG-out	1	out	out	1.45	7.6	0
+MAPK1	mitogen-activated protein kinase 1	239	14412	8aoj	A	A	DFG-in	1	in	in	1.12	8	N8L
+MAPK10	mitogen-activated protein kinase 10	247	13812	7orf	A	A	DFG-in	1	in	in	1.7	8	0G3
+MAPK11	mitogen-activated protein kinase 11	250	2765	3gc9		A	DFG-in	1	in	in	2.05	8	B45
+MAPK12	mitogen-activated protein kinase 12	252	11900	6una	B	A	DFG-in	1	in	in	2.55	8	0
+MAPK13	mitogen-activated protein kinase 13	251	15129	8x23	A	A	DFG-in	1	in	in	1.5	8	0
+MAPK14	mitogen-activated protein kinase 14	249	5017	4f9y	B	A	DFG-in	1	in	in	1.85	8	LM3
+MAPK14	mitogen-activated protein kinase 14	249	11619	6sfi	B	A	DFG-out	1	out	in	1.6	8	LB5
+MAPK3	mitogen-activated protein kinase 3	240	1713	4qtb	B	A	DFG-in	1	in	in	1.4	8	38Z
+MAPK6	mitogen-activated protein kinase 6	242	12797	6ylc		B	DFG-in	1	in	in	2.43	8	OXW
+MAPK7	mitogen-activated protein kinase 7	243	6590	5byz	A	A	DFG-in	1	in	in	1.65	8	4WE
+MAPK8	mitogen-activated protein kinase 8	245	4634	4awi	B	A	DFG-in	1	in	in	1.91	8	AQ2
+MAPK9	mitogen-activated protein kinase 9	246	14241	7n8t	A	A	DFG-in	1	in	in	1.69	8	AMP
+MAPK9	mitogen-activated protein kinase 9	246	1235	3npc		A	DFG-out	1	out	in	2.35	7.6	B96
+MAPKAPK2	mitogen-activated protein kinase-activated protein kinase 2	150	13548	6t8x		A	DFG-in	1	in	in	2.81	8	B97
+MAPKAPK3	mitogen-activated protein kinase-activated protein kinase 3	148	4590	3fhr	A	A	DFG-in	1	in	in	1.9	8	P4O
+MARK1	microtubule affinity regulating kinase 1	125	255	2hak		E	DFG-in	1	in	in	2.6	7.6	0
+MARK2	microtubule affinity regulating kinase 2	124	6410	5eak		A	DFG-in	1	in	in	2.8	8	24R
+MARK3	microtubule affinity regulating kinase 3	126	15736	9vgr		A	DFG-in	1	in	out	2.00001	8	A1ER9
+MARK4	microtubule affinity regulating kinase 4	127	15101	8xfl		A	DFG-in	1	in	out	3	8	0
+MELK	maternal embryonic leucine zipper kinase	128	6657	5ih9	B	A	DFG-in	1	in	in	1.79	8	6BF
+MERTK	MER proto-oncogene, tyrosine kinase	400	12962	7aaz	A	A	DFG-in	1	in	out	1.855	8	R6K
+MET	MET proto-oncogene, receptor tyrosine kinase	446	2972	4r1v	B	A	DFG-in	1	in	out	1.2	8	3E8
+MET	MET proto-oncogene, receptor tyrosine kinase	446	3025	4mxc	B	A	DFG-out	1	out	in	1.63	8	DWF
+MKNK1	MAP kinase interacting serine/threonine kinase 1	152	9464	5wvd		A	DFG-out	1	out	in	3	7.2	7UX
+MKNK2	MAP kinase interacting serine/threonine kinase 2	151	765	2ac3		A	DFG-out	1	out	out	2.1	8	0
+MLKL	mixed lineage kinase domain-like	528	7269	5ko1	A	A	DFG-in	1	in	in	2.16	8	6UY
+MST1R	macrophage stimulating 1 receptor	447	15346	8zkd	B	A	DFG-in	1	in	out	2.05	8	ANP
+MTOR	Serine/threonine-protein kinase mTOR	97	14569	8era		A	DFG-in	1	in	in	2.86	9.6	XZ9
+MUSK	muscle, skeletal, receptor tyrosine kinase	448	15670	9snu		A	DFG-in	2	in	in	2.62	8.2	0
+MUSK	muscle, skeletal, receptor tyrosine kinase	448	15669	9sn0		A	DFG-out	2	out	in	2.2	8.8	0
+MYLK4	myosin light chain kinase family member 4	157	4866	2x4f	A	B	DFG-in	2	in	in	2.67	8.7	16X
+NEK7	NIMA related kinase 7	289	15999	8ws0	A	A	DFG-out	1	out	out	2.12	7.2	0
+NTRK1	neurotrophic tyrosine kinase, receptor, type 1	480	3611	4yne	B	A	DFG-in	1	in	in	2.02	8	4EK
+NTRK1	neurotrophic tyrosine kinase, receptor, type 1	480	14686	7xbi	B	A	DFG-out	1	out	in	2.16	7.6	CVY
+NTRK2	neurotrophic tyrosine kinase, receptor, type 2	481	3600	4at3		A	DFG-in	1	in	out	1.77	8	LTI
+NTRK2	neurotrophic tyrosine kinase, receptor, type 2	481	3597	4at5		A	DFG-out	1	out	out	1.71	7.6	MUJ
+NTRK3	neurotrophic tyrosine kinase, receptor, type 3	482	11696	6kzc		A	DFG-out	2	out	in	2	8	DZC
+OXSR1	oxidative stress responsive 1	353	4838	2vwi	A	C	DFG-in	1	in	out	2.15	8	ANP
+PAK1	p21 protein (Cdc42/Rac)-activated kinase 1	367	166	3q4z	A	A	DFG-in	1	in	in	1.89	8	ANP
+PAK1	p21 protein (Cdc42/Rac)-activated kinase 1	367	153	4zjj	B	A	DFG-out	1	out	out	2.2	7.6	4OR
+PAK2	p21 protein (Cdc42/Rac)-activated kinase 2	368	15809	9ws2	B	A	DFG-in	1	in	in	1.9	8	ANP
+PAK3	p21 protein (Cdc42/Rac)-activated kinase 3	369	9462	6fd3	A	A	DFG-in	1	in	in	1.52	8	ADP
+PAK4	p21 protein (Cdc42/Rac)-activated kinase 4	370	8569	5vef	A	A	DFG-in	1	in	in	1.75	8	M77
+PAK5	p21 protein (Cdc42/Rac)-activated kinase 7	372	14952	8c12	A	A	DFG-in	1	in	in	1.549	8	0
+PAK6	p21 protein (Cdc42/Rac)-activated kinase 6	371	4680	4ks8	B	A	DFG-in	1	in	in	1.95	8	B49
+PASK	PAS domain containing serine/threonine kinase	132	3377	3dls		C	DFG-in	1	in	in	2.3	8	ADP
+PBK	PDZ binding kinase	325	7084	5j0a		B	DFG-in	1	in	out	2.74	4	0
+PDGFRA	platelet derived growth factor receptor alpha	452	15730	8xrr		A	DFG-in	1	in	in	2.57	8	A1LV8
+PDGFRA	platelet derived growth factor receptor alpha	452	12103	6jol		A	DFG-out	1	out	in	1.9	8	STI
+PDPK1	3-phosphoinositide dependent protein kinase 1	27	6193	4xx9	A	A	DFG-in	1	in	in	1.4	8	ATP
+PDPK1	3-phosphoinositide dependent protein kinase 1	27	3200	3nax		A	DFG-out	1	out	out	1.75	8	MP7
+PHKG1	phosphorylase kinase, gamma 1 (muscle)	158	15264	8xyb		C	DFG-in	2	in	in	3.1	8	0
+PHKG1	phosphorylase kinase, gamma 1 (muscle)	158	15265	8jfl		B	DFG-out	2	out	out	2.9	3.6	0
+PHKG2	phosphorylase kinase, gamma 2 (testis)	159	1893	2y7j	B	A	DFG-in	1	in	in	2.5	8	B49
+PI4K2A	phosphatidylinositol 4-kinase type 2 alpha	1089	9259	4pla		A	DFG-in	1	in	in	2.77	7.6	ATP
+PI4K2B	phosphatidylinositol 4-kinase type 2 beta	1091	14384	8a5x		A	DFG-na	1	out-like	in	2.4	7.6	L6A
+PI4KB	phosphatidylinositol 4-kinase beta	1090	10442	6gl3		A	DFG-in	1	in	in	2.77	8	EMW
+PIK3C3	phosphatidylinositol 3-kinase catalytic subunit type 3	1088	13981	7rsp	A	A	DFG-in	1	in	in	1.67	7.6	7IK
+PIK3CA	Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform	1087	14536	8exl	B	A	DFG-in	1	in	in	1.989	8	799
+PIK3CD	Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform	1082	11546	6pyr	B	A	DFG-in	1	in	in	2.21	7.6	P5J
+PIK3CG	Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit gamma isoform	1081	9216	6aud	B	A	DFG-in	1	in	in	2.02	7.6	BWY
+PIK3R4	phosphoinositide-3-kinase regulatory subunit 4	332	15428	9mhf		A	DFG-out	1	out	out	2.73	4	0
+PIM1	Pim-1 proto-oncogene, serine/threonine kinase	160	2322	3a99		A	DFG-in	1	in	in	1.6	8	ANP
+PIM2	Pim-2 proto-oncogene, serine/threonine kinase	161	1415	4x7q		A	DFG-in	2	in	in	2.33	7.8	3YR
+PINK1	PTEN induced putative kinase 1	295	16222	9x4x		B	DFG-na	2	out-like	out	3.08	3.6	0
+PKMYT1	protein kinase, membrane associated tyrosine/threonine 1	334	8342	5vcz	A	A	DFG-in	1	in	in	1.5	8	XZN
+PKN1	protein kinase N1	44	548	4otg	A	A	DFG-in	1	in	in	2.6	8	2V9
+PKN2	protein kinase N2	45	535	4crs		A	DFG-in	1	in	in	2.75	8	AGS
+PLK1	polo like kinase 1	311	4958	2owb	B	A	DFG-in	1	in	in	2.1	8	626
+PLK2	polo like kinase 2	313	5560	4i5p	B	A	DFG-in	1	in	in	1.74	8	1D1
+PLK3	polo like kinase 3	312	3797	4b6l		A	DFG-in	1	in	in	1.9	8	9ZP
+PLK4	polo like kinase 4	314	16260	37oc	B	A	DFG-in	1	in	out	1.69	8	A1DQE
+PRKAA1	protein kinase AMP-activated catalytic subunit alpha 1	117	10714	6c9h		A	DFG-in	1	in	out	2.65	8	STU
+PRKAA2	protein kinase AMP-activated catalytic subunit alpha 2	118	6423	4zhx	B	C	DFG-in	1	in	in	2.99	8	4O7
+PRKAA2	protein kinase AMP-activated catalytic subunit alpha 2	118	196	2h6d	A	A	DFG-out	1	out	in	1.85	6	0
+PRKACA	protein kinase cAMP-activated catalytic subunit alpha	28	5287	4wb8	B	A	DFG-in	1	in	in	1.55	8	ATP
+PRKCA	protein kinase C alpha	33	15159	8u37	A	A	DFG-in	1	in	in	2.48	8	V5U
+PRKCB	protein kinase C beta	34	2549	2i0e		B	DFG-in	1	in	in	2.6	8	PDS
+PRKCH	protein kinase C eta	39	14694	8fp1		A	DFG-in	1	in	in	1.85	8	XXF
+PRKCI	protein kinase C iota	40	7067	5li1	B	A	DFG-in	1	in	in	2	8	ANP
+PRKCQ	protein kinase C theta	37	5357	1xjd		A	DFG-in	1	in	in	2	8	STU
+PRKG1	protein kinase, cGMP-dependent, type I	42	14791	7t4t	A	A	DFG-in	1	in	in	2.08	8	ATP
+PRPF4B	pre-mRNA processing factor 4B	236	5541	4ijp	A	B	DFG-in	1	in	in	2.25	8	1EH
+PTK2	protein tyrosine kinase 2	425	13316	6yoj	B	A	DFG-in	1	in	in	1.361	8	P4N
+PTK2	protein tyrosine kinase 2	425	233	4k9y	B	A	DFG-out	1	out	in	2	7.2	K9Y
+PTK2B	protein tyrosine kinase 2 beta	424	15171	8xox	A	A	DFG-in	1	in	in	1.9	8	YAM
+PTK2B	protein tyrosine kinase 2 beta	424	86	3fzt		A	DFG-out	1	out	in	1.95	7.6	4JZ
+PTK6	protein tyrosine kinase 6	468	9999	6cz3	B	A	DFG-in	1	in	out	1.8	8	FLJ
+PTK7	protein tyrosine kinase 7 (inactive)	401	12291	6vg3		C	DFG-out	1	out	in	1.95	7.2	0
+RAF1	Raf-1 proto-oncogene, serine/threonine kinase	510	15542	9mmq		A	DFG-in	1	in	out	2.9	8	AGS
+RET	ret proto-oncogene	454	14048	7dua	A	A	DFG-in	1	in	in	1.64	8	HJ0
+RIOK1	Serine/threonine-protein kinase RIO1	100	13012	6zxg		z	DFG-in	2	in	in	2.6	9.3	ATP
+RIOK2	Serine/threonine-protein kinase RIO2	101	10874	6fdm	A	C	DFG-in	1	in	in	2.1	7.6	ANP
+RIPK1	receptor interacting serine/threonine kinase 1	511	561	4neu	B	A	DFG-out	1	out	in	2.57	8	Q1A
+RIPK2	receptor interacting serine/threonine kinase 2	512	6175	5ar5	B	A	DFG-in	1	in	in	2.66	8	IQ7
+RIPK2	receptor interacting serine/threonine kinase 2	512	6174	5ar7	A	A	DFG-out	1	out	in	2.71	7.6	SR8
+RIPK3	receptor interacting serine/threonine kinase 3	513	13995	7mx3		A	DFG-in	2	in	in	3.23	7.6	ZOV
+RNASEL	ribonuclease L	303	466	4oav		D	DFG-in	1	in	in	2.1	8	ACP
+ROCK1	Rho associated coiled-coil containing protein kinase 1	9	2692	3v8s		D	DFG-in	1	in	in	2.29	8	0HD
+ROCK1	Rho associated coiled-coil containing protein kinase 1	9	2690	3twj		D	DFG-out	1	out	in	2.9	7.2	0
+ROCK2	Rho associated coiled-coil containing protein kinase 2	10	12744	7jnt	A	A	DFG-in	1	in	in	2.214	8	VFA
+ROR2	receptor tyrosine kinase-like orphan receptor 2	456	412	3zzw	B	A	DFG-na	1	out-like	out	2.9	7.2	0
+ROS1	ROS proto-oncogene 1 , receptor tyrosine kinase	458	198	4uxl		A	DFG-in	1	in	in	2.4	8	5P8
+RPS6KA1-b	ribosomal protein S6 kinase A1 (2nd domain)	58	5570	4nif	B	A	DFG-in	1	in	in	2.15	8	0
+RPS6KA2	ribosomal protein S6 kinase A2	53	15216	8xov		A	DFG-in	2	in	out	2.55	6.8	ANP
+RPS6KA2-b	ribosomal protein S6 kinase A2 (2nd domain)	57	15082	8wf4		A	DFG-in	1	in	in	2.65	8	0
+RPS6KA3	ribosomal protein S6 kinase A3	55	132	4nw6	A	A	DFG-in	1	in	in	1.74	8	2NS
+RPS6KA3-b	ribosomal protein S6 kinase A3 (2nd domain)	59	1493	4d9t		A	DFG-in	1	in	in	2.4	8	0JG
+RPS6KA5	ribosomal protein S6 kinase A5	49	107	1vzo	B	A	DFG-in	1	in	out	1.8	7.2	0
+RPS6KA5-b	ribosomal protein S6 kinase A5 (2nd domain)	50	4600	3kn5		B	DFG-in	1	in	in	2.4	8	ANP
+RPS6KB1	ribosomal protein S6 kinase B1	51	1851	3wf7	B	A	DFG-in	1	in	in	1.85	8	FS9
+RYK	receptor-like tyrosine kinase	457	11943	6tua		A	DFG-in	2	in	in	2.38	9.3	0
+SIK3	SIK family kinase 3	134	15240	8r4u		A	DFG-in	1	in	in	2.416	8	XW3
+SLK	STE20 like kinase	374	1832	4usf	B	A	DFG-na	1	out-like	in	1.75	7.2	6UI
+SMG1	Serine/threonine-protein kinase SMG1	98	14004	7pw8		A	DFG-in	1	in	in	2.82	6.8	ANP
+SRC	SRC proto-oncogene, non-receptor tyrosine kinase	462	979	2src		A	DFG-in	1	in	out	1.5	8	ANP
+SRPK1	SRSF protein kinase 1	256	9466	5my8	A	A	DFG-in	1	in	in	1.7	8	RXZ
+SRPK2	SRSF protein kinase 2	257	14616	7zkx	B	A	DFG-in	1	in	in	2.06	8	IXQ
+STK10	serine/threonine kinase 10	373	955	5ajq	B	A	DFG-in	2	in	in	2.2	9.6	DB8
+STK10	serine/threonine kinase 10	373	8623	6eim	A	B	DFG-out	2	out	in	1.43	8.9	B6E
+STK11	serine/threonine kinase 11	123	1868	2wtk		C	DFG-in	1	in	in	2.65	8	ANP
+STK16	serine/threonine kinase 16	280	2230	2buj		B	DFG-in	2	in	in	2.6	9.2	STU
+STK17B	serine/threonine kinase 17b	143	12642	6zjf	A	A	DFG-in	1	in	in	1.75	8	QM2
+STK24	serine/threonine kinase 24	380	5611	3a7i		A	DFG-in	1	in	in	1.45	8	ADE
+STK25	serine/threonine kinase 25	381	463	2xik	A	A	DFG-in	2	in	in	1.97	9.2	J60
+STK26	serine/threonine protein kinase 26	382	1807	3ggf	A	A	DFG-na	2	out-like	out	2.35	9.6	GVD
+STK3	serine/threonine kinase 3	363	7028	5dh3	B	A	DFG-in	2	in	in	2.47	9.6	5BS
+STK32A	serine/threonine kinase 32A	68	4684	4fr4	A	C	DFG-in	1	in	in	2.29	8	STU
+STK33	serine/threonine kinase 33	137	16278	11qh	A	A	DFG-in	1	in	in	2.9	8	A1DA3
+STK38	serine/threonine kinase 38	24	10326	6bxi		A	DFG-na	1	out-like	out	2.2	8	ANP
+STK4	serine/threonine kinase 4	364	12241	6yat		A	DFG-in	1	in	in	2.58	8	OJ5
+STRADA	STE20-related kinase adaptor alpha	376	3486	3gni		B	DFG-in	1	in	in	2.35	8	ATP
+STRADA	STE20-related kinase adaptor alpha	376	3484	2wtk		E	DFG-out	1	out	in	2.65	8	ANP
+SYK	spleen tyrosine kinase	470	1180	4fyo	A	A	DFG-in	1	in	in	1.4	8	0VF
+TAOK3	TAO kinase 3	378	11003	6bdn	B	A	DFG-in	1	in	in	1.5	8	ADP
+TBK1	TANK-binding kinase 1	272	606	4euu	A	B	DFG-in	1	in	in	1.8	8	BX7
+TEK	TEK receptor tyrosine kinase	477	5554	1fvr		B	DFG-na	1	out-like	out	2.2	8	0
+TGFBR1	transforming growth factor beta receptor I	521	6207	4x2f	A	A	DFG-in	1	in	in	1.49	8	3WJ
+TGFBR2	transforming growth factor beta receptor II	527	15262	8ygz	A	A	DFG-in	1	in	in	2.1	8	0
+TLK2	tousled like kinase 2	324	9943	5o0y		A	DFG-in	1	in	in	2.86	8	AGS
+TNIK	TRAF2 and NCK interacting kinase	360	14475	7xzr	B	A	DFG-in	1	in	in	2.26	8	ANP
+TNK2	tyrosine kinase, non-receptor, 2	394	14103	7kp6	B	A	DFG-in	1	in	in	1.79	8	WTP
+TNNI3K	TNNI3 interacting kinase	496	6060	4yfi	B	B	DFG-in	1	in	in	2.7	8	4CW
+TP53RK	TP53 regulating kinase	264	14559	7szc		A	DFG-in	1	in	in	1.71	8	DO0
+TRIB1	tribbles pseudokinase 1	170	10622	6dc0	A	A	DFG-in	1	in	in	2.8	6.8	0
+TRIB2	tribbles pseudokinase 2	171	14365	7upm		A	DFG-in	1	in	in	2.7	7.2	0
+TTBK1	tau tubulin kinase 1	191	14719	7zhp	B	A	DFG-in	1	in	in	1.8	8	IQY
+TTBK2	tau tubulin kinase 2	192	14140	7q8z	B	A	DFG-in	1	in	in	1.57	8	9IK
+TTK	TTK protein kinase	326	4724	4js8		A	DFG-in	1	in	in	1.94	8	1PF
+TTN	titin	154	126	1tki		B	DFG-in	1	in	in	2	8	0
+TYK2	tyrosine kinase 2	441	3332	4gih	B	A	DFG-in	1	in	in	2	8	0X5
+TYK2-b	tyrosine kinase 2 (2nd domain)	442	14847	8s99	A	A	DFG-in	1	in	in	1.71	8	ZS3
+ULK1	unc-51 like autophagy activating kinase 1	328	1876	4wno	B	A	DFG-in	1	in	in	1.56	8	3RF
+ULK2	unc-51 like autophagy activating kinase 2	329	16035	9se9	A	A	DFG-in	1	in	in	1.97	8	A1JNH
+ULK4	unc-51 like kinase 4	331	11889	6u5l	B	A	DFG-in	1	in	in	1.75	8	3RJ
+VRK1	vaccinia related kinase 1	193	9810	6cnx	B	A	DFG-in	2	in	in	2	9.6	F87
+VRK2	vaccinia related kinase 2	194	15788	9fet		A	DFG-in	2	in	in	2.4	9	REB
+VRK3	vaccinia related kinase 3	195	2936	2jii	A	B	DFG-in	2	in	out	2	8	0
+WEE1	WEE1 G2 checkpoint kinase	333	14754	8bju	B	A	DFG-in	1	in	in	1.53	8	QT9
+WEE2	WEE1 homolog 2 (S. pombe)	335	8349	5vdk		A	DFG-in	1	in	in	2.7	8	8X7
+WNK1	WNK lysine deficient protein kinase 1	336	8327	5we8	A	B	DFG-in	1	in	out	2.01	8	ANP
+WNK3	WNK lysine deficient protein kinase 3	338	8152	5o1v	A	B	DFG-in	1	in	out	1.72	8	0
+ZAP70	zeta chain of T cell receptor associated protein kinase 70kDa	471	2733	1u59	B	A	DFG-in	1	in	in	2.3	8	STU

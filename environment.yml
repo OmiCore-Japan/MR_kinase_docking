@@ -1,0 +1,19 @@
+# Conda environment for the analysis.
+# Versions are those the published numbers were produced with.
+name: fluorescein-kinome
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - matplotlib=3.11.2
+  - rdkit=2026.03.1
+  - openbabel=3.2.1
+  - pip
+  - pip:
+      - meeko==0.8.0
+# Installed separately (not on conda-forge for every platform):
+#   AutoDock Vina, build f458505-mod of the 1.2 series
+#   xtb 6.8.0 and CREST 3.0.2  (conda-forge, channel: conda-forge)
+#   PyMOL, for the rendered complexes in Figures 6 and S5
